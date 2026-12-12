@@ -1,0 +1,11 @@
+{
+  "name": "英语小勇士·星球探险",
+  "short_name": "英语小勇士",
+  "description": "每天五分钟，边玩边勇敢说英语",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6f4ff",
+  "theme_color": "#3978f6",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
